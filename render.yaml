@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: healthtrack-proxy
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: GEMINI_KEY
+        value: AIzaSyCchzyOkA4QkAkB9r04g-VZgtTDJIcq9t0
