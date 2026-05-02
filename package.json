@@ -1,18 +1,16 @@
 {
   "name": "healthtrack-proxy",
-  "version": "1.0.0",
-  "description": "Proxy server for HealthTrack vision and AI analysis",
+  "version": "2.0.0",
+  "description": "Proxy server for HealthTrack - no external fetch dependency",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js"
+    "start": "node server.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
-    "express": "^4.18.2",
-    "node-fetch": "^2.7.0"
+    "express": "^4.18.2"
   },
   "engines": {
-    "node": ">=16.0.0"
+    "node": ">=18.0.0"
   }
 }
